@@ -1,6 +1,6 @@
 Welcome to the lxdapi-web-server wiki!
 
-[视频教程](https://www.bilibili.com/video/BV1CpS2BoEem)基于v2.0.2,包括数据盘,网络配置教程
+[[视频教程参考]](https://www.bilibili.com/video/BV1CpS2BoEem)基于v2.0.2,包括数据盘,网络配置教程
 
 [1.LXDAPI安装使用教程](https://github.com/xkatld/lxdapi-web-server/wiki/1.LXDAPI%E5%AE%89%E8%A3%85%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
